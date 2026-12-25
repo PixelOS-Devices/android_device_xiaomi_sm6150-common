@@ -4,6 +4,12 @@
     "target_path": "hardware/xiaomi"
   },
   {
+    "remote": "gitlab",
+    "repository": "pixelos-aosp/android_hardware_dolby",
+    "target_path": "hardware/dolby",
+    "branch": "seventeen-qpr2-hidl"
+  },
+  {
     "repository": "PixelOS-Devices/android_kernel_xiaomi_sm6150",
     "target_path": "kernel/xiaomi/sm6150"
   },
